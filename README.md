@@ -50,7 +50,7 @@ Clique no ícone da extensão na barra do Brave e use os botões da lista.
 | `popup.html/css/js` | Interface e lógica (roda só no popup, sem background) |
 | `fonts/` | DM Sans variável usada no popup, mais a licença OFL |
 | `docs/popup.png` | Screenshot do popup usado no README |
-| `icon*.png` | Ícones |
+| `icon*.png` / `icon.svg` | Ícones da extensão (PNG 16/32/48/128 gerados a partir do SVG) |
 
 ## Créditos
 
