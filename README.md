@@ -46,4 +46,10 @@ Clique no ícone da extensão na barra do Brave e use os botões da lista.
 |---|---|
 | `manifest.json` | Manifest V3, permissões mínimas (`tabs` + `favicon`) |
 | `popup.html/css/js` | Interface e lógica (roda só no popup, sem background) |
+| `fonts/` | DM Sans variável usada no popup, mais a licença OFL |
 | `icon*.png` | Ícones |
+
+## Créditos
+
+Fonte [DM Sans](https://github.com/googlefonts/dm-fonts) © The DM Sans Project Authors,
+licenciada sob a SIL Open Font License 1.1 (`fonts/OFL.txt`).

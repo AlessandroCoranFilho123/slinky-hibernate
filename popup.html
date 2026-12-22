@@ -6,15 +6,81 @@
   <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-  <header>
-    <input id="filter" type="search" placeholder="Filtrar abas" aria-label="Filtrar abas" autofocus>
-    <div class="bar">
-      <span id="stats"></span>
-      <button id="hibernate-others">Hibernar outras</button>
+  <header class="top">
+    <div class="brand-line">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M19.1 15.4A8.2 8.2 0 0 1 8.6 4.9 8.4 8.4 0 1 0 19.1 15.4Z" fill="currentColor" />
+            <path d="m17.4 4.1.6 1.6 1.6.6-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6.6-1.6Z" fill="currentColor" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">Slinky<span>Hibernate</span></div>
+          <div class="brand-caption">Gerenciador de abas</div>
+        </div>
+      </div>
+      <button id="hibernate-others" type="button" title="Hibernar todas as abas que podem hibernar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8a8.5 8.5 0 1 0 10.4 10.4Z" />
+        </svg>
+        <span>Hibernar outras</span>
+      </button>
+    </div>
+    <div class="heading">
+      <div>
+        <h1>Suas abas</h1>
+        <p class="description">Coloque em repouso as abas que você não está usando.</p>
+      </div>
+      <div class="heading-side">
+        <div class="count" id="count">0 abertas</div>
+        <div class="count-sub" id="stats">0 hibernadas</div>
+      </div>
     </div>
   </header>
-  <main id="tabs"></main>
-  <div id="toast" role="status"></div>
+
+  <main class="content">
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <circle cx="10.8" cy="10.8" r="6.6" />
+        <path d="m16 16 4.2 4.2" />
+      </svg>
+      <input id="filter" class="search" type="search" placeholder="Buscar aba..." autocomplete="off" spellcheck="false" aria-label="Buscar aba" autofocus>
+    </div>
+
+    <div class="list-heading">
+      <span>Abas do navegador</span>
+      <span id="available">0 podem hibernar</span>
+    </div>
+
+    <section class="tabs" id="tabs" aria-label="Lista de abas"></section>
+
+    <div class="empty" id="empty">
+      <div class="empty-symbol" aria-hidden="true">⌕</div>
+      <strong>Nenhuma aba encontrada</strong>
+      <p>Tente buscar por outro nome ou domínio.</p>
+    </div>
+  </main>
+
+  <footer class="bottom">
+    <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 11v5m0-8h.01" />
+    </svg>
+    <p><strong>As abas hibernadas continuam abertas.</strong> Ao selecioná-las novamente, o Brave recarrega a página.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg class="toast-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m5 12 4 4L19 6" />
+    </svg>
+    <svg class="toast-err" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7.5V13m0 3.5h.01" />
+    </svg>
+    <span id="toast-text"></span>
+  </div>
+
   <script src="popup.js"></script>
 </body>
 </html>
