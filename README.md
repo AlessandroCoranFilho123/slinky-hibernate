@@ -1,13 +1,15 @@
-# SlinkyHibernate (Brave)
+# Slinky Hibernate (Brave)
 
-SlinkyHibernate é uma extensão simples e privada para gerenciar e hibernar abas do Brave e economizar memória RAM.
+Slinky Hibernate é uma extensão simples e privada para gerenciar e hibernar abas do Brave e economizar memória RAM.
 Feita só para uso pessoal — não coleta nada, não tem servidor, não pede login.
 
-![Popup do SlinkyHibernate com a lista de abas](docs/popup.png)
+Repositório: [github.com/AlessandroCoranFilho123/slinky-hibernate](https://github.com/AlessandroCoranFilho123/slinky-hibernate)
+
+![Popup do Slinky Hibernate com a lista de abas](assets/popup.png)
 
 ## O que ela faz
 
-- Lista todas as abas de todas as janelas do Brave (com favicon, título e URL).
+- Lista todas as abas de todas as janelas do Brave (com favicon, título e domínio).
 - **Hibernar** descarrega uma aba individualmente (`chrome.tabs.discard`): a aba sai da RAM e
   recarrega sozinha quando você clica nela.
 - **Hibernar outras**: hiberna tudo de uma vez, exceto a ativa de cada janela e as que tocam áudio.
@@ -44,10 +46,9 @@ Clique no ícone da extensão na barra do Brave e use os botões da lista.
 
 ## Site
 
-A landing page fica em `site/index.html` (pode ser aberta direto no navegador).
-Publicação via GitHub Pages a partir de `site/` exige um workflow de Actions
-(Pages por branch só serve a raiz ou `/docs`).
-
+A landing page fica em [`site/index.html`](site/index.html) (pode ser aberta direto no navegador).
+Publicação no GitHub Pages pelo workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml)
+(Settings → Pages → Source: GitHub Actions).
 
 ## Estrutura
 
@@ -57,11 +58,13 @@ Publicação via GitHub Pages a partir de `site/` exige um workflow de Actions
 | `popup.html/css/js` | Interface e lógica (roda só no popup, sem background) |
 | `fonts/` | DM Sans variável usada no popup, mais a licença OFL |
 | `site/index.html` + `site/styles.css` | Landing page do projeto |
-| `site/assets/` | Ícone e fonte usados pela landing page |
-| `docs/popup.png` | Screenshot do popup usado no README |
+| `site/assets/` | Ícone, fonte e licença OFL usados pela landing page |
+| `assets/popup.png` | Screenshot do popup usado no README |
+| `.github/workflows/pages.yml` | Publica `site/` no GitHub Pages |
 | `icon*.png` / `icon.svg` | Ícones da extensão (PNG 16/32/48/128 gerados a partir do SVG) |
 
 ## Créditos
 
 Fonte [DM Sans](https://github.com/googlefonts/dm-fonts) © The DM Sans Project Authors,
-licenciada sob a SIL Open Font License 1.1 (`fonts/OFL.txt`).
+licenciada sob a SIL Open Font License 1.1 (`fonts/OFL.txt`, também incluída em
+`site/assets/fonts/OFL.txt`).

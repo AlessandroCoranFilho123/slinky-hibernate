@@ -58,9 +58,11 @@ async function hibernate(tab, button) {
     button.classList.add("done");
     button.innerHTML = CHECK_ICON;
     toast("Aba hibernada — RAM liberada.", "ok");
-  } else {
-    toast("O Brave não deixou hibernar esta aba.", "err");
+    // deixa o check aparecer antes de a lista ser reconstruída
+    setTimeout(refresh, 380);
+    return;
   }
+  toast("O Brave não deixou hibernar esta aba.", "err");
   await refresh();
 }
 
@@ -78,7 +80,7 @@ async function hibernateOthers() {
   const button = $("#hibernate-others");
   button.disabled = true;
   await refresh(); // evita agir sobre uma lista velha
-  button.disabled = true;
+  button.disabled = true; // render() reabilita o botão; mantém travado durante a operação
 
   const targets = allTabs.filter((tab) => canHibernate(tab) && !tab.audible);
   if (!targets.length) {

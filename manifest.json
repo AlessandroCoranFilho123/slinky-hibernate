@@ -1,12 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "SlinkyHibernate",
+  "name": "Slinky Hibernate",
   "version": "1.4.0",
-  "description": "Gerencie e hiberna abas do Brave para economizar memória RAM. Abas hibernadas recarregam quando você clica nelas.",
+  "description": "Gerencie e hiberne abas do Brave para economizar memória RAM. Abas hibernadas recarregam quando você clica nelas.",
+  "minimum_chrome_version": "102",
   "permissions": ["tabs", "favicon"],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "SlinkyHibernate",
+    "default_title": "Slinky Hibernate",
     "default_icon": {
       "16": "icon16.png",
       "32": "icon32.png",
