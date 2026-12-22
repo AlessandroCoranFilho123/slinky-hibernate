@@ -5,7 +5,7 @@ Feita só para uso pessoal — não coleta nada, não tem servidor, não pede lo
 
 Repositório: [github.com/AlessandroCoranFilho123/slinky-hibernate](https://github.com/AlessandroCoranFilho123/slinky-hibernate)
 
-![Popup do Slinky Hibernate com a lista de abas](assets/popup.png)
+![Prévia do popup do Slinky Hibernate com a lista de abas](assets/popup.png)
 
 ## O que ela faz
 
