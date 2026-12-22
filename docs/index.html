@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SlinkyHibernate: extensão para Brave que hiberna abas e libera RAM. As abas continuam abertas e recarregam quando você clica. 100% local, sem conta e sem servidor.">
+    <title>SlinkyHibernate — menos RAM, mesmas abas</title>
+    <link rel="icon" href="assets/icon128.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="SlinkyHibernate, início">
+        <img src="assets/icon.svg" alt="">
+        <span>Slinky<span class="brand-accent">Hibernate</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#stack">Stack</a>
+        <a href="#instalar">Instalação</a>
+      </nav>
+      <a class="github-link" href="https://github.com/AlessandroCoranFilho123/slinky-hibernate" target="_blank" rel="noopener noreferrer" aria-label="GitHub do projeto SlinkyHibernate" title="GitHub do projeto">
+        <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">Extensão para Brave</p>
+          <h1>Menos RAM.<br>Mesmas abas.</h1>
+          <p class="hero-text">SlinkyHibernate coloca em repouso as abas que você não está usando: elas saem da memória, continuam abertas na barra e recarregam sozinhas quando você clica. Sem conta, sem nuvem, sem mensalidade.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#instalar">Instalar no Brave</a>
+            <a class="button button-quiet" href="https://github.com/AlessandroCoranFilho123/slinky-hibernate" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+          </div>
+          <p class="microcopy">Manifest V3 · popup-only · 100% local</p>
+        </div>
+
+        <div class="popup-window" aria-hidden="true">
+          <div class="popup-top">
+            <div class="popup-brand-line">
+              <div class="popup-brand">
+                <span class="popup-mark">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M19.1 15.4A8.2 8.2 0 0 1 8.6 4.9 8.4 8.4 0 1 0 19.1 15.4Z" fill="currentColor"/><path d="m17.4 4.1.6 1.6 1.6.6-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6.6-1.6Z" fill="currentColor"/></svg>
+                </span>
+                <div>
+                  <div class="popup-name">Slinky<span>Hibernate</span></div>
+                  <div class="popup-caption">Gerenciador de abas</div>
+                </div>
+              </div>
+              <span class="popup-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>
+                <span>Hibernar outras</span>
+              </span>
+            </div>
+            <div class="popup-heading">
+              <div>
+                <div class="popup-h1">Suas abas</div>
+                <p class="popup-desc">Coloque em repouso as abas que você não está usando.</p>
+              </div>
+              <div class="popup-side">
+                <span class="popup-count">23 abertas</span>
+                <small>7 hibernadas</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="popup-content">
+            <div class="popup-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.2 4.2"/></svg>
+              Buscar aba...
+            </div>
+            <div class="popup-list-head">
+              <span>Abas do navegador</span>
+              <span>16 podem hibernar</span>
+            </div>
+            <div class="popup-tabs">
+              <div class="popup-tab">
+                <span class="popup-fav" style="--fav-bg:#2b3440;--fav-fg:#e6edf3">GH</span>
+                <div class="popup-tab-info">
+                  <div class="popup-title-line"><span class="popup-title">SlinkyHibernate · GitHub</span><span class="popup-tag tag-current">atual</span></div>
+                  <span class="popup-domain">github.com</span>
+                </div>
+                <span class="popup-btn is-disabled">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>
+                </span>
+              </div>
+              <div class="popup-tab">
+                <span class="popup-fav" style="--fav-bg:#3a2326;--fav-fg:#ffb3b3">YT</span>
+                <div class="popup-tab-info">
+                  <div class="popup-title-line"><span class="popup-title">Lofi para programar · 3 h</span><span class="popup-tag tag-audio">áudio</span></div>
+                  <span class="popup-domain">youtube.com</span>
+                </div>
+                <span class="popup-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>
+                </span>
+              </div>
+              <div class="popup-tab">
+                <span class="popup-fav" style="--fav-bg:#22303f;--fav-fg:#9fc6ff">MDN</span>
+                <div class="popup-tab-info">
+                  <div class="popup-title-line"><span class="popup-title">chrome.tabs.discard</span></div>
+                  <span class="popup-domain">developer.chrome.com</span>
+                </div>
+                <span class="popup-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>
+                </span>
+              </div>
+              <div class="popup-tab is-sleeping">
+                <span class="popup-fav" style="--fav-bg:#2a2f38;--fav-fg:#cfd8e3">W</span>
+                <div class="popup-tab-info">
+                  <div class="popup-title-line"><span class="popup-title">Hibernação (computação)</span><span class="popup-tag tag-sleep">dormindo</span></div>
+                  <span class="popup-domain">pt.wikipedia.org</span>
+                </div>
+                <span class="popup-btn is-asleep">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="popup-bottom">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
+            <p><b>As abas hibernadas continuam abertas.</b> Ao selecioná-las, o Brave recarrega a página.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="recursos" class="section-shell feature-section">
+        <div class="section-intro">
+          <h2>Discreta na barra.<br>Eficiente na memória.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-wide">
+            <div>
+              <h3>Hibernar outras, de uma vez</h3>
+              <p>Um clique descarrega todas as abas que podem hibernar, exceto a ativa de cada janela e as que estão tocando áudio. O que importa fica acordado.</p>
+            </div>
+            <div class="mini-chips"><span class="mini-chip">exceto aba ativa</span><span class="mini-chip">exceto áudio</span><span class="mini-chip">todas as janelas</span></div>
+          </article>
+          <article class="feature-card">
+            <h3>Uma aba, quando quiser</h3>
+            <p>Cada linha da lista tem seu próprio botão de hibernar. A aba sai da RAM e volta sozinha quando você clica nela.</p>
+            <div class="mini-action"><span class="mini-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8a8.5 8.5 0 1 0 10.4 10.4Z"/></svg></span><span>Hibernar aba</span><i></i></div>
+          </article>
+          <article class="feature-card">
+            <h3>Busca instantânea</h3>
+            <p>Filtre por título ou URL quando a lista estiver grande. A atualização é automática: abriu, fechou ou mudou de estado, a lista acompanha.</p>
+            <div class="mini-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.2 4.2"/></svg>Buscar aba...</div>
+          </article>
+          <article class="feature-card">
+            <h3>Nada sai do navegador</h3>
+            <p>Sem background, sem servidor, sem login. Os favicons vêm do cache local do Brave pela API <code>_favicon</code> — o popup não faz nenhuma requisição externa.</p>
+            <div class="mini-chips mini-chips-light"><span class="mini-chip">sem rede</span><span class="mini-chip">sem telemetria</span></div>
+          </article>
+          <article class="feature-card">
+            <h3>Feedback em cada ação</h3>
+            <p>Quantas abas hibernou, quantas faltaram e por quê — em avisos curtos no próprio popup, sem janela extra nem configuração.</p>
+            <div class="mini-toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>5 abas hibernadas</div>
+          </article>
+        </div>
+      </section>
+
+      <section id="como-funciona" class="how-section">
+        <div class="section-shell how-layout">
+          <div class="how-copy">
+            <h2>A aba some da RAM.<br>Não da sua barra.</h2>
+            <p>Hibernar é descarregar o conteúdo da aba da memória. Ela continua na barra do Brave, com título e endereço, e recarrega do zero quando você a seleciona.</p>
+            <div class="steps">
+              <div class="step"><span class="step-num">01</span><div><b>Você hiberna</b><p>Pelo botão da linha ou por “Hibernar outras”.</p></div></div>
+              <div class="step"><span class="step-num">02</span><div><b>O Brave descarrega</b><p>O conteúdo da aba sai da RAM; o estado da aba permanece.</p></div></div>
+              <div class="step"><span class="step-num">03</span><div><b>Você clica</b><p>A aba recarrega sozinha, como se tivesse acabado de abrir.</p></div></div>
+            </div>
+          </div>
+          <aside class="limit-card">
+            <svg class="limit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
+            <h3>Limitação do navegador</h3>
+            <p>A aba <strong>visível no momento não pode ser hibernada</strong>: o <code>chrome.tabs.discard</code> rejeita a aba ativa. É uma restrição do Chromium, não da extensão. URLs do sistema (<code>brave://</code>, <code>chrome://</code>) são ignoradas.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="stack" class="stack-section section-shell">
+        <div class="section-intro">
+          <h2>Stack mínima.</h2>
+        </div>
+        <p class="section-copy">Sem framework, sem build, sem serviço rodando. É uma extensão Manifest V3 que vive inteira no popup: HTML, CSS e JavaScript puro.</p>
+        <div class="stack-grid">
+          <article class="stack-card"><h3>Manifest V3</h3><p>Permissões mínimas: <code>tabs</code> e <code>favicon</code>.</p><span class="stack-tag">manifest.json</span></article>
+          <article class="stack-card"><h3>chrome.tabs.discard</h3><p>A API nativa do Chromium que descarrega a aba e libera a memória.</p><span class="stack-tag">tabs</span></article>
+          <article class="stack-card"><h3>_favicon</h3><p>Ícones lidos do cache interno do Brave, sem baixar nada da web.</p><span class="stack-tag">favicon</span></article>
+          <article class="stack-card"><h3>Popup-only</h3><p>Nenhum background ou service worker: tudo roda quando o popup abre.</p><span class="stack-tag">sem worker</span></article>
+          <article class="stack-card"><h3>DM Sans</h3><p>Fonte variável embutida, sob SIL Open Font License 1.1.</p><span class="stack-tag">OFL 1.1</span></article>
+          <article class="stack-card"><h3>Zero dependências</h3><p>Nada de bundler, npm ou CDN. Abrir a pasta já é instalar.</p><span class="stack-tag">vanilla</span></article>
+        </div>
+        <a class="text-link stack-link" href="https://github.com/AlessandroCoranFilho123/slinky-hibernate" target="_blank" rel="noopener noreferrer">Ver o código no GitHub</a>
+      </section>
+
+      <section id="instalar" class="download-section section-shell">
+        <div class="download-card">
+          <div class="download-copy">
+            <h2>Instale em<br>4 passos.</h2>
+            <p class="download-note">Modo desenvolvedor, por enquanto.</p>
+          </div>
+          <div class="download-actions">
+            <ol class="install-steps">
+              <li>Abra <code>brave://extensions</code></li>
+              <li>Ative o <strong>Modo do desenvolvedor</strong></li>
+              <li>Clique em <strong>Carregar sem compactação</strong></li>
+              <li>Selecione a pasta do projeto</li>
+            </ol>
+            <a class="button button-primary" href="https://github.com/AlessandroCoranFilho123/slinky-hibernate" target="_blank" rel="noopener noreferrer">Baixar do GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <div class="brand"><img src="assets/icon.svg" alt=""><span>Slinky<span class="brand-accent">Hibernate</span></span></div>
+      <p>Abas em repouso, só no seu computador.</p>
+      <div class="footer-right">
+        <a class="github-link" href="https://github.com/AlessandroCoranFilho123/slinky-hibernate" target="_blank" rel="noopener noreferrer" aria-label="GitHub do projeto SlinkyHibernate" title="GitHub do projeto">
+          <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        </a>
+        <span>© 2026 SlinkyHibernate</span>
+      </div>
+    </footer>
+  </body>
+</html>
