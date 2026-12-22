@@ -1,7 +1,9 @@
 # SlinkyHibernate (Brave)
 
-Extensão simples e privada para gerenciar e hibernar abas do Brave e economizar memória RAM.
+SlinkyHibernate é uma extensão simples e privada para gerenciar e hibernar abas do Brave e economizar memória RAM.
 Feita só para uso pessoal — não coleta nada, não tem servidor, não pede login.
+
+![Popup do SlinkyHibernate com a lista de abas](docs/popup.png)
 
 ## O que ela faz
 
@@ -47,6 +49,7 @@ Clique no ícone da extensão na barra do Brave e use os botões da lista.
 | `manifest.json` | Manifest V3, permissões mínimas (`tabs` + `favicon`) |
 | `popup.html/css/js` | Interface e lógica (roda só no popup, sem background) |
 | `fonts/` | DM Sans variável usada no popup, mais a licença OFL |
+| `docs/popup.png` | Screenshot do popup usado no README |
 | `icon*.png` | Ícones |
 
 ## Créditos
