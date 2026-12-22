@@ -44,8 +44,9 @@ Clique no ícone da extensão na barra do Brave e use os botões da lista.
 
 ## Site
 
-A landing page fica em `docs/index.html` (pode ser aberta direto no navegador).
-Para publicar no GitHub Pages, aponte Pages para a branch `main`, pasta `/docs`.
+A landing page fica em `site/index.html` (pode ser aberta direto no navegador).
+Publicação via GitHub Pages a partir de `site/` exige um workflow de Actions
+(Pages por branch só serve a raiz ou `/docs`).
 
 
 ## Estrutura
@@ -55,8 +56,8 @@ Para publicar no GitHub Pages, aponte Pages para a branch `main`, pasta `/docs`.
 | `manifest.json` | Manifest V3, permissões mínimas (`tabs` + `favicon`) |
 | `popup.html/css/js` | Interface e lógica (roda só no popup, sem background) |
 | `fonts/` | DM Sans variável usada no popup, mais a licença OFL |
-| `docs/index.html` + `docs/styles.css` | Landing page do projeto (GitHub Pages, pasta `/docs`) |
-| `docs/assets/` | Ícone e fonte usados pela landing page |
+| `site/index.html` + `site/styles.css` | Landing page do projeto |
+| `site/assets/` | Ícone e fonte usados pela landing page |
 | `docs/popup.png` | Screenshot do popup usado no README |
 | `icon*.png` / `icon.svg` | Ícones da extensão (PNG 16/32/48/128 gerados a partir do SVG) |
 
