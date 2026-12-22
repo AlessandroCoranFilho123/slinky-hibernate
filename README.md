@@ -47,8 +47,7 @@ Clique no ícone da extensão na barra do Brave e use os botões da lista.
 ## Site
 
 A landing page fica em [`site/index.html`](site/index.html) (pode ser aberta direto no navegador).
-Publicação no GitHub Pages pelo workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml)
-(Settings → Pages → Source: GitHub Actions).
+Publicada em [slinky-hibernate-site.vercel.app](https://slinky-hibernate-site.vercel.app) (Vercel).
 
 ## Estrutura
 
@@ -60,7 +59,6 @@ Publicação no GitHub Pages pelo workflow [`.github/workflows/pages.yml`](.gith
 | `site/index.html` + `site/styles.css` | Landing page do projeto |
 | `site/assets/` | Ícone, fonte e licença OFL usados pela landing page |
 | `assets/popup.png` | Screenshot do popup usado no README |
-| `.github/workflows/pages.yml` | Publica `site/` no GitHub Pages |
 | `icon*.png` / `icon.svg` | Ícones da extensão (PNG 16/32/48/128 gerados a partir do SVG) |
 
 ## Créditos
